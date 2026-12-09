@@ -17,7 +17,6 @@ Decision points:
 Adjustments: guard every new workflow with `if: github.repository == 'open-commons-observatory/foss-insights'` so FI repositories do not inherit it; scopes `tool db render taxonomy playbook decisions docs tests ci deps release`; anchor the changelog tag pattern (`^v[0-9]+\.[0-9]+\.[0-9]+$`) because the reference's `v[0-9]*` would also match the legacy tag `v1-markdown-records`; use the changelog as the upgrade guide for FI repositories (mark schema migrations and breaking changes with `!` or `BREAKING CHANGE:`); adapt `CONTRIBUTING.md` and `dependabot.yml` (`github-actions`, `pip`, prefix `chore(deps)`). **Write template commits as Conventional Commits from now on.** Do not merge a Release PR without the owner's say.
 
 ## Next
-- LICENSE: 0BSD, said once in the root LICENSE.
 - Commit analysis (schema extension); multiple corpora for successor comparison; private-repository CI path.
 - A `fi update-from-template` command (today it is a documented manual procedure).
 - Cosmetic: the template site title reads "FOSS Insights - FOSS Insights".
